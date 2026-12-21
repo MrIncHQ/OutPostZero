@@ -18,12 +18,12 @@ On first launch, the launcher assembles and verifies the packaged executable fro
 
 ## Current release
 
-Version: `0.15.4`
+Version: `0.16.14`
 
 SHA-256 for the assembled `Outpost Zero.exe`:
 
 ```text
-B12CDBCD80B69E824F80EC91321C45F0DB88FBF1BACBF755AC58D0C083B13128
+74B203635AC59BC9DA142FF255A3A77E363A521D6F3A2FC55DEE11578F3D6A3C
 ```
 
 This repository is used only to distribute ready-to-run Outpost Zero releases. Source code is not published here.
